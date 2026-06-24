@@ -1,0 +1,11 @@
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\bin\Debug\PizzaProjct.exe.config
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\bin\Debug\PizzaProjct.exe
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\bin\Debug\PizzaProjct.pdb
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.csproj.AssemblyReference.cache
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.csproj.SuggestedBindingRedirects.cache
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.Form1.resources
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.Properties.Resources.resources
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.csproj.GenerateResource.cache
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.csproj.CoreCompileInputs.cache
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.exe
+C:\Users\idris\source\repos\.NET exercice\PizzaProjct\obj\Debug\PizzaProjct.pdb
